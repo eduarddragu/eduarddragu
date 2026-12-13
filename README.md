@@ -14,6 +14,7 @@ Senior site reliability engineer at **Docebo**, in Milan. I've spent six years o
 - Keeping ~40 EKS clusters and their Aurora databases out of the incident channel
 - Building [(Another) Habit Tracker](https://github.com/eduarddragu/another-habit-tracker): it picks what I study, nags me until it's done and blocks my doomscrolling
 - Building [(Another) Reminder App](https://github.com/eduarddragu/another-reminder-app): it tells me what to buy when I'm actually at the shop
+- Building [(Another) Ledger](https://github.com/eduarddragu/another-ledger): one screen for what's left this month, investments against targets and Trade Republic CSVs
 - Training for the next race, and keeping the vibes up!
 
 <br>
