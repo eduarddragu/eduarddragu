@@ -15,6 +15,7 @@ Senior site reliability engineer at **Docebo**, in Milan. I've spent six years o
 - Building [(Another) Habit Tracker](https://github.com/eduarddragu/another-habit-tracker): it picks what I study, nags me until it's done and blocks my doomscrolling
 - Building [(Another) Reminder App](https://github.com/eduarddragu/another-reminder-app): it tells me what to buy when I'm actually at the shop
 - Building [(Another) Ledger](https://github.com/eduarddragu/another-ledger): one screen for what's left this month, investments against targets and Trade Republic CSVs
+- Building [(Another) Launcher](https://github.com/eduarddragu/another-launcher): the day at a glance, the few apps I use and a question before Instagram
 - Training for the next race, and keeping the vibes up!
 
 <br>
